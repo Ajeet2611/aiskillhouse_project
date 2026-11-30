@@ -1,0 +1,74 @@
+<resources>
+    <string name="app_name">QuickResolve</string>
+
+    <!-- Header & Navigation -->
+    <string name="subtitle_active_tickets">Active Tickets</string>
+    <string name="subtitle_assistant_chat">Assistant Chat</string>
+    <string name="subtitle_solutions_hub">Solutions Hub</string>
+    <string name="subtitle_account_settings">Account &amp; Profile</string>
+    <string name="title_ticket_details">Ticket Details</string>
+
+    <string name="nav_assistant">Assistant</string>
+    <string name="nav_tickets">Tickets</string>
+    <string name="nav_solutions">Solutions</string>
+    <string name="nav_profile">Profile</string>
+
+    <!-- Content Descriptions -->
+    <string name="cd_brand_logo">QuickResolve logo</string>
+    <string name="cd_notifications">Notifications</string>
+    <string name="cd_profile_avatar">User profile avatar</string>
+    <string name="cd_go_back">Go back</string>
+    <string name="cd_more_options">More options</string>
+    <string name="cd_voice_input">Voice input</string>
+    <string name="cd_scan_upload">Scan or upload image</string>
+    <string name="cd_attach_file">Add attachment or image</string>
+    <string name="cd_send_message">Send message</string>
+    <string name="cd_thumbs_up">Thumbs up</string>
+    <string name="cd_thumbs_down">Thumbs down</string>
+    <string name="cd_dismiss">Dismiss notification</string>
+    <string name="cd_specialist_avatar">Tier-2 support specialist portrait</string>
+
+    <!-- Smart Triage Home -->
+    <string name="home_greeting_title">Hi there, what can we solve fast?</string>
+    <string name="home_greeting_subtitle">AI-powered instant resolutions in under 30s</string>
+    <string name="home_quick_ask_placeholder">Ask anything or tap an option…</string>
+    <string name="home_resolve_now">Resolve Now</string>
+    <string name="home_instant_fixes_title">1-Tap Instant Fixes</string>
+    <string name="home_instant_fixes_subtitle">Zero typing required</string>
+    <string name="home_shortcuts_count">4 Shortcuts</string>
+    <string name="home_recent_history">Recent History</string>
+    <string name="home_view_all">View All</string>
+    <string name="home_show_less">Show Less</string>
+    <string name="home_start_new_chat">Start New Chat</string>
+
+    <!-- Active Fast-Resolution Chat -->
+    <string name="chat_bot_name">QuickResolve AI</string>
+    <string name="chat_instant_reply">Instant Reply</string>
+    <string name="chat_talk_to_human">Talk to Human</string>
+    <string name="chat_details">Details</string>
+    <string name="chat_hide">Hide</string>
+    <string name="chat_view_receipt">View Receipt</string>
+    <string name="chat_mark_resolved">Mark Resolved</string>
+    <string name="chat_resolved">Resolved</string>
+    <string name="chat_was_helpful">Was this helpful?</string>
+    <string name="chat_composer_placeholder">Type or speak…</string>
+    <string name="chat_resolved_toast">Issue marked as resolved! Ticket #4821 archived.</string>
+
+    <!-- Instant Human Escalation -->
+    <string name="escalation_wait_badge">UNDER 1 MIN WAIT</string>
+    <string name="escalation_connecting_title">Connecting to a specialist</string>
+    <string name="escalation_connecting_subtitle">Our tier-2 agent will take over seamlessly with full context.</string>
+    <string name="escalation_context_title">AI Chat Context Transferred</string>
+    <string name="escalation_status_ready">Ready</string>
+    <string name="escalation_summary_intro">3-bullet AI summary of your session (no repeating yourself!):</string>
+    <string name="escalation_edit_details">Edit details</string>
+    <string name="escalation_choose_method">Choose How to Connect</string>
+    <string name="escalation_instant_routing">Instant routing</string>
+    <string name="escalation_continue_chat">Continue in Chat</string>
+    <string name="escalation_recommended">Recommended</string>
+    <string name="escalation_continue_chat_desc">Seamless transition in current conversation. Average reply in 45s.</string>
+    <string name="escalation_instant_callback">Instant Callback</string>
+    <string name="escalation_security_banner">Session token &amp; tier-2 verified authentication active</string>
+    <string name="escalation_confirm_connect">Confirm &amp; Connect</string>
+    <string name="escalation_back_to_ai">Back to AI Quick Fixes</string>
+</resources>
